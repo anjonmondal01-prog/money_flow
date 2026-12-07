@@ -1,0 +1,2 @@
+# Tests
+Browser local mode test suite reference.
